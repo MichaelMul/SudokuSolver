@@ -1,0 +1,7 @@
+puzzle,empties,algorithm,solved,time_s,calls,assignments,backtracks,is_valid_calls
+Default: Easy,51,enum,False,30.0,,,,
+Default: Easy,51,dfs,True,0.0493451000074856,4209,4208,4157,37652
+Default: Medium,45,enum,False,30.0,,,,
+Default: Medium,45,dfs,True,0.0004959999932907522,55,54,9,307
+e,78,enum,False,30.0,,,,
+e,78,dfs,True,0.002320899977348745,198,197,119,1465
